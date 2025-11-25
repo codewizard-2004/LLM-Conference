@@ -1,0 +1,5 @@
+{
+  "name": "LLM Conference",
+  "description": "A simulation environment for interacting with multiple local LLM instances in a debate or roundtable format.",
+  "requestFramePermissions": []
+}
